@@ -1,0 +1,18 @@
+# Runtime artefacts produced by QRMe / busybox httpd
+*.log
+*.pid
+port.slot
+server.cfg
+server.log
+cloud.log
+chat.log
+chat.lock
+httpd.conf
+serverdir.png
+favicon.ico
+cgi-bin/
+tunnel.pid
+
+# Generated per-session files
+*.tmp
+*.swp
